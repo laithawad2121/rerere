@@ -1,0 +1,11 @@
+/* Main WallPrint unified accent color.
+   All former green text, buttons, borders, focus rings and interactive states use #3894C4. */
+:root {
+  --mwp-green: #3894C4;
+  --mwp-accent: #3894C4;
+  --accent: #3894C4;
+  --text-accent: #3894C4;
+  --green: #3894C4;
+  --green-dark: #3894C4;
+  --global-menu-accent: #3894C4;
+}

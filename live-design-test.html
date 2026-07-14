@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="dark" name="color-scheme"/>
+<title>Main WallPrint</title>
+<link href="assets/img/favicon-main-wallprint.png" rel="icon" type="image/png"/>
+<link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="#3894C4" name="theme-color"/>
+<link href="assets/css/original-live-test.css?v=iframefix-20260714" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/css/text-accent-3894c4.css?v=1">
+</head>
+<body>
+<main class="live-test" id="liveTestApp">
+<section aria-labelledby="liveTestTitle" class="live-test__section">
+<header class="live-test__header">
+<div>
+<p class="live-test__eyebrow">Live-Design-Test</p>
+<h1 id="liveTestTitle">Sehen Sie die Idee vor dem Druck auf der Wand.</h1>
+</div>
+<p class="live-test__intro">
+          Laden Sie ein Motiv hoch oder schreiben Sie Text, positionieren Sie ihn auf der Vorschau und bekommen Sie ein Gefühl für das Ergebnis.
+        </p>
+</header>
+<div class="live-test__workspace">
+<section aria-label="Live-Vorschau" class="preview-card">
+<div class="preview-card__bar">
+<div class="preview-card__status">
+<span aria-hidden="true" class="status-dot"></span>
+<span id="previewStatus">Vorschau bereit</span>
+</div>
+<div class="preview-card__bar-actions">
+<button aria-label="Motiv zentrieren" class="icon-button" id="centerDesign" title="Motiv zentrieren" type="button">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 3v18M3 12h18M8 8l4-4 4 4M8 16l4 4 4-4M8 8l-4 4 4 4M16 8l4 4-4 4"></path></svg>
+</button>
+<button aria-label="Alles zurücksetzen" class="icon-button" id="resetAll" title="Alles zurücksetzen" type="button">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 4v6h6M20 20v-6h-6M5.5 18.5a9 9 0 0 0 14-3M18.5 5.5a9 9 0 0 0-14 3"></path></svg>
+</button>
+</div>
+</div>
+<div aria-label="Motivvorschau. Mit den Pfeiltasten kann das Motiv verschoben werden." class="wall-stage" id="wallStage" tabindex="0">
+<img alt="Heller Raum mit Wandfläche" class="wall-stage__photo" decoding="async" id="wallPhoto" src="assets/img/mainwall-pics/mwp-design-analytical.webp"/>
+<div aria-hidden="true" class="wall-stage__shade"></div>
+<div aria-hidden="true" class="wall-surface" id="wallSurface"></div>
+<div aria-hidden="true" class="print-safe-area" id="printSafeArea"><span>25 cm Sicherheitsabstand</span></div>
+<div aria-label="Vorschau des Wandmotivs" class="artwork artwork--text" id="artwork" role="img">
+<span id="artworkText">Main WallPrint</span>
+<img alt="Hochgeladenes Motiv" decoding="async" id="artworkImage"/>
+<span aria-hidden="true" class="artwork__drag-label">Ziehen</span>
+</div>
+<div aria-hidden="true" class="print-scan" id="printScan"></div>
+<div aria-hidden="true" class="printer" id="printer">
+<span class="printer__beam"></span>
+<img alt="" decoding="async" height="997" src="assets/img/printer-machine-transparent.png" width="488"/>
+</div>
+<div aria-hidden="true" class="print-progress" id="printProgress">
+<span id="printProgressBar"></span>
+</div>
+<p class="wall-stage__hint" id="dragHint">Motiv innerhalb der markierten Druckfläche positionieren. 25 cm Abstand zum Rand werden automatisch eingehalten.</p>
+</div>
+<div class="preview-card__footer">
+<span id="positionReadout">Position 50 / 42</span>
+<span id="sizeReadout">Größe 48 %</span>
+<span>25 cm Randabstand aktiv</span>
+</div>
+</section>
+<aside aria-label="Einstellungen für den Live-Design-Test" class="controls-card">
+<div class="controls-card__heading">
+<div>
+<p class="controls-card__eyebrow">Motiv bearbeiten</p>
+<h2>Live-Test</h2>
+</div>
+<span class="mode-badge" id="modeBadge">Text</span>
+</div>
+<div class="action-priority-panel" aria-label="Druckaktionen">
+  <div class="primary-actions primary-actions--priority">
+    <button class="button button--primary" id="startPrint" type="button">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+      Drucken starten
+    </button>
+    <button class="button button--secondary" id="replayPrint" type="button">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4v6h6M5.5 18.5a9 9 0 1 0-1.2-9"></path></svg>
+      Wiederholen
+    </button>
+  </div>
+  <div aria-live="polite" class="status-message status-message--priority" id="statusMessage" role="status">
+    Motiv innerhalb der markierten Fläche einstellen. Der Randabstand von 25 cm wird automatisch eingehalten.
+  </div>
+</div>
+
+<div class="safety-notice" role="note">
+  <strong>25 cm Sicherheitsabstand</strong>
+  <span>Der Wanddruck benötigt zu allen Wandkanten mindestens 25 cm Abstand. Die Vorschau berücksichtigt diesen Rand automatisch.</span>
+</div>
+<div class="mobile-accordion desktop-accordion" data-mobile-accordion=""><section class="mobile-accordion__item is-open" data-mobile-accordion-item="motiv"><button aria-controls="mobileAccordionMotiv" aria-expanded="true" class="mobile-accordion__trigger" data-mobile-accordion-trigger="motiv" type="button"><span><strong>Motiv &amp; Datei</strong><small>Text, Bild, Logo und Wandfoto</small></span><i aria-hidden="true"></i></button><div class="mobile-accordion__content" id="mobileAccordionMotiv"><div class="mobile-accordion__body"><div aria-label="Motivart" class="mode-switch mobile-panel mobile-panel--motiv" role="tablist">
+<button aria-controls="textControls" aria-selected="true" class="mode-switch__button is-active" id="textModeButton" role="tab" type="button">Text</button>
+<button aria-controls="imageControls" aria-selected="false" class="mode-switch__button" id="imageModeButton" role="tab" type="button">Bild / Logo</button>
+</div><section aria-labelledby="textModeButton" class="control-panel mobile-panel mobile-panel--motiv is-active" id="textControls" role="tabpanel">
+<label class="field">
+<span>Text auf der Wand</span>
+<input autocomplete="off" id="textInput" maxlength="40" type="text" value="Main WallPrint"/>
+</label>
+<div class="field-row">
+<label class="field field--compact">
+<span>Textfarbe</span>
+<span class="color-control">
+<input aria-label="Textfarbe auswählen" id="textColor" type="color" value="#f4f4f2"/>
+<output for="textColor" id="textColorValue">#F4F4F2</output>
+</span>
+</label>
+<label class="field field--compact">
+<span>Schrift</span>
+<select id="fontStyle">
+<option value="sans">Klar</option>
+<option value="serif">Editorial</option>
+<option value="condensed">Kompakt</option>
+</select>
+</label>
+</div>
+</section><section aria-labelledby="imageModeButton" class="control-panel mobile-panel mobile-panel--motiv" hidden="" id="imageControls" role="tabpanel">
+<label class="upload-zone" for="imageInput" id="artworkDropZone">
+<input accept="image/png,image/jpeg,image/webp,image/svg+xml" id="imageInput" type="file"/>
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"></path></svg>
+<strong>Bild oder Logo auswählen</strong>
+<small>PNG, JPG, WEBP oder SVG · maximal 12 MB</small>
+</label>
+<div aria-live="polite" class="file-feedback" id="fileFeedback"></div>
+<label class="toggle-control">
+<input checked="" id="removeBackground" type="checkbox"/>
+<span aria-hidden="true" class="toggle-control__track"></span>
+<span>
+<strong>Hellen Hintergrund entfernen</strong>
+<small>Geeignet für Logos auf weißem oder einfarbigem Hintergrund.</small>
+</span>
+</label>
+</section><details class="wall-photo-control mobile-panel mobile-panel--motiv">
+<summary>Eigenes Wandfoto verwenden <span>optional</span></summary>
+<div class="wall-photo-control__body">
+<label class="secondary-upload" for="wallImageInput">
+<input accept="image/png,image/jpeg,image/webp" id="wallImageInput" type="file"/>
+                Wandfoto auswählen
+              </label>
+<button class="text-button" id="resetWallPhoto" type="button">Standardraum wiederherstellen</button>
+<p aria-live="polite" class="field-note" id="wallFileFeedback"></p>
+</div>
+</details></div></div></section><section class="mobile-accordion__item" data-mobile-accordion-item="position"><button aria-controls="mobileAccordionPosition" aria-expanded="false" class="mobile-accordion__trigger" data-mobile-accordion-trigger="position" type="button"><span><strong>Position</strong><small>Motiv auf der Wand verschieben</small></span><i aria-hidden="true"></i></button><div class="mobile-accordion__content" id="mobileAccordionPosition"><div class="mobile-accordion__body"><div class="position-controls mobile-panel mobile-panel--position">
+<div class="position-controls__header">
+<span>Motiv positionieren</span>
+<small>Pfeiltasten funktionieren ebenfalls</small>
+</div>
+<div aria-label="Motiv verschieben" class="direction-pad">
+<button aria-label="Nach oben" data-move-y="-3" type="button">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 15l7-7 7 7"></path></svg>
+</button>
+<button aria-label="Nach links" data-move-x="-3" type="button">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M15 5l-7 7 7 7"></path></svg>
+</button>
+<button aria-label="Motiv zentrieren" class="direction-pad__center" id="centerDesignPad" type="button">
+<span></span>
+</button>
+<button aria-label="Nach rechts" data-move-x="3" type="button">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9 5l7 7-7 7"></path></svg>
+</button>
+<button aria-label="Nach unten" data-move-y="3" type="button">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 9l7 7 7-7"></path></svg>
+</button>
+</div>
+</div></div></div></section><section class="mobile-accordion__item" data-mobile-accordion-item="details"><button aria-controls="mobileAccordionDetails" aria-expanded="false" class="mobile-accordion__trigger" data-mobile-accordion-trigger="details" type="button"><span><strong>Eigenschaften</strong><small>Größe, Deckkraft und Drehung</small></span><i aria-hidden="true"></i></button><div class="mobile-accordion__content" id="mobileAccordionDetails"><div class="mobile-accordion__body"><div class="range-group mobile-panel mobile-panel--details">
+<label class="range-control">
+<span><strong>Größe</strong><output for="sizeRange" id="sizeValue">48 %</output></span>
+<input id="sizeRange" max="82" min="18" type="range" value="48"/>
+</label>
+<label class="range-control">
+<span><strong>Deckkraft</strong><output for="opacityRange" id="opacityValue">100 %</output></span>
+<input id="opacityRange" max="100" min="20" type="range" value="100"/>
+</label>
+<label class="range-control">
+<span><strong>Drehung</strong><output for="rotationRange" id="rotationValue">0°</output></span>
+<input id="rotationRange" max="15" min="-15" type="range" value="0"/>
+</label>
+</div><div class="secondary-actions mobile-panel mobile-panel--details">
+<button class="text-button" id="clearDesign" type="button">Motiv löschen</button>
+<button class="text-button text-button--danger" disabled="" id="stopPrint" type="button">Animation stoppen</button>
+</div></div></div></section></div>
+
+
+
+
+
+
+
+
+
+
+</aside>
+</div>
+</section>
+</main>
+<div aria-live="polite" class="toast" id="toast" role="status"></div>
+<script src="assets/js/original-live-test.js?v=iframefix-20260714"></script>
+</body>
+</html>

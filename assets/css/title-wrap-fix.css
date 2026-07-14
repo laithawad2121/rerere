@@ -1,0 +1,79 @@
+/* Prevent service and project titles from breaking inside words. */
+.home-page #services .mosaic-card h3,
+.home-page .service-overview-card h3,
+.project-page .related-card strong,
+.project-page .project-step h3,
+.project-page .project-hero-copy h1,
+.project-page .section-head h2,
+.project-page .project-detail-panel h2 {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: normal;
+  word-break: keep-all;
+  hyphens: none;
+  text-wrap: balance;
+}
+
+/* Service-card headings: large enough to read, small enough to keep full words intact. */
+.home-page #services .mosaic-card h3 {
+  font-size: clamp(1.35rem, 1.75vw, 2.05rem);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+}
+
+.home-page .service-overview-card h3 {
+  font-size: clamp(1.3rem, 1.7vw, 1.95rem);
+  line-height: 1.04;
+}
+
+/* Related service tiles on project pages. */
+.project-page .project-related-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.project-page .related-card {
+  min-width: 0;
+  padding: clamp(18px, 1.8vw, 26px);
+}
+
+.project-page .related-card strong {
+  display: block;
+  font-size: clamp(1.25rem, 1.55vw, 1.85rem);
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+}
+
+.project-page .related-card[href*="designerstellung"] strong,
+.project-page .related-card[href*="akustikpaneele"] strong {
+  font-size: clamp(1.18rem, 1.42vw, 1.7rem);
+}
+
+@media (max-width: 1180px) {
+  .project-page .project-related-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-page .related-card strong,
+  .project-page .related-card[href*="designerstellung"] strong,
+  .project-page .related-card[href*="akustikpaneele"] strong {
+    font-size: clamp(1.35rem, 2.6vw, 1.9rem);
+  }
+}
+
+@media (max-width: 760px) {
+  .home-page #services .mosaic-card h3,
+  .home-page .service-overview-card h3 {
+    font-size: clamp(1.35rem, 6.4vw, 1.85rem);
+    line-height: 1.04;
+  }
+
+  .project-page .project-related-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-page .related-card strong,
+  .project-page .related-card[href*="designerstellung"] strong,
+  .project-page .related-card[href*="akustikpaneele"] strong {
+    font-size: clamp(1.45rem, 7vw, 2rem);
+  }
+}

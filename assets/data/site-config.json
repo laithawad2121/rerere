@@ -1,0 +1,202 @@
+{
+  "version": 2,
+  "enabled": false,
+  "sectionOrder": [
+    "hero",
+    "about",
+    "process",
+    "why",
+    "services",
+    "moodboard",
+    "calculator",
+    "team",
+    "faq",
+    "tracking",
+    "contact",
+    "designTest"
+  ],
+  "hiddenSections": [],
+  "texts": {
+    "hero.title": "Main WallPrint",
+    "hero.eyebrow": "Direkter Wanddruck mit professionellen Details",
+    "hero.lead": "Wir drucken Logos, Bilder, Texte und individuelle Motive direkt auf Wände und geeignete Oberflächen. Von der Vorbereitung der Datei bis zum Termin vor Ort kümmern wir uns um die Umsetzung.",
+    "about.title": "Präziser Wanddruck mit Design und sauberer Umsetzung.",
+    "services.title": "Unsere Leistungen rund um Wand- und Großformatdruck.",
+    "faq.title": "Individuelle Wanddesigns mit dem Wanddrucker."
+  },
+  "services": [
+    {
+      "title": "Druck auf Akustikpaneele",
+      "description": "Wir bedrucken geeignete Akustikpaneele mit Logos, Mustern oder Illustrationen. Die Paneelaufteilung wird im Entwurf berücksichtigt, damit das Motiv sauber über die Fläche läuft.",
+      "href": "project.html?project=akustikpaneele",
+      "image": "assets/img/mainwall-pics/mwp-acoustic-lath.webp"
+    },
+    {
+      "title": "Wanddrucke",
+      "description": "Logos, Fotos, Typografie und Illustrationen werden direkt auf die vorbereitete Wand gedruckt. Ohne Folie und ohne Tapetenbahnen.",
+      "href": "project.html?project=wanddrucke",
+      "image": "assets/img/mainwall-pics/mwp-wall-tropical.webp"
+    },
+    {
+      "title": "Druck auf Stoffbanner",
+      "description": "Textile Banner für Messe, Bühne, Verkaufsfläche oder Fotohintergrund. Format und Druckdaten werden auf Einsatzort und Betrachtungsabstand abgestimmt.",
+      "href": "project.html?project=stoffbanner",
+      "image": "assets/img/mainwall-pics/mwp-banner-rollup.webp"
+    },
+    {
+      "title": "Druck auf Leinwand",
+      "description": "Fotos, Kunstmotive und Unternehmensgrafiken auf Leinwand. Bildausschnitt, Format und Auflösung stimmen wir auf den vorgesehenen Raum ab.",
+      "href": "project.html?project=leinwand",
+      "image": "assets/img/mainwall-pics/mwp-leinwand-sunflowers.webp"
+    },
+    {
+      "title": "Designerstellung",
+      "description": "Sie schicken Logo, Foto, Skizze oder eine grobe Idee. Wir prüfen Auflösung, Maßstab, Farben und Lesbarkeit und erstellen daraus eine druckfähige Datei.",
+      "href": "project.html?project=designerstellung",
+      "image": "assets/img/mainwall-pics/mwp-designer-tablet-restored.webp"
+    }
+  ],
+  "benefits": [],
+  "team": [],
+  "faq": [
+    {
+      "question": "Was ist Wallprint?",
+      "answer": "Wallprint ist eine moderne Drucktechnik, mit der individuelle Motive direkt auf Wände gedruckt werden. Mit unserem Wanddrucker verwandeln wir Fotos, Logos, Grafiken, Schriftzüge oder Designs in hochwertige Wandgestaltungen – direkt vor Ort und ohne Folien oder Tapeten."
+    },
+    {
+      "question": "Auf welchen Oberflächen kann gedruckt werden?",
+      "answer": "Der Wanddruck ist auf vielen Oberflächen möglich, darunter:\n• Putz\n• Beton\n• Gipskarton\n• Holz\n• Glas\n• Fliesen\n• Metall\n• Tapeten\n• Außenfassaden\nFalls Sie unsicher sind, prüfen wir die Eignung Ihrer Wand gerne vorab."
+    },
+    {
+      "question": "Wie groß kann ein Wanddruck sein?",
+      "answer": "Die Größe ist nahezu frei wählbar. Vom kleinen Logo bis hin zu großflächigen Wandmotiven über mehrere Meter ist fast alles möglich."
+    },
+    {
+      "question": "Kann ich mein eigenes Motiv verwenden?",
+      "answer": "Ja. Sie können eigene Fotos, Logos oder Grafiken bereitstellen, sofern Sie die Rechte daran besitzen. Wir prüfen die Druckqualität und beraten Sie bei Bedarf zur optimalen Umsetzung."
+    },
+    {
+      "question": "Wie lange dauert ein Wanddruck?",
+      "answer": "Die Dauer hängt von Größe und Detailgrad des Motivs ab. Kleinere Motive sind oft innerhalb von 2–3 Stunden fertig. Größere Projekte können mehrere Stunden oder einen Arbeitstag in Anspruch nehmen."
+    },
+    {
+      "question": "Muss die Wand speziell vorbereitet werden?",
+      "answer": "Die Wand sollte sauber, trocken und möglichst eben sein. Kleine Unebenheiten sind in der Regel kein Problem. Bei Bedarf beraten wir Sie zur optimalen Vorbereitung."
+    },
+    {
+      "question": "Sind die Drucke langlebig?",
+      "answer": "Ja. Die verwendeten Farben sind langlebig, UV-beständig und für den Innenbereich ausgelegt. Bei normaler Nutzung bleiben die Drucke über viele Jahre farbintensiv. Durch die UV-Aushärtung ist der Wanddruck sofort trocken."
+    },
+    {
+      "question": "Kann der Druck wieder entfernt werden?",
+      "answer": "Der Wanddruck kann je nach Oberfläche entfernt oder überstrichen werden. Welche Lösung sinnvoll ist, hängt vom Untergrund und der späteren Nutzung ab."
+    },
+    {
+      "question": "Für wen eignet sich Wallprint?",
+      "answer": "Unsere Wanddrucke eignen sich unter anderem für:\n• Privatwohnungen und Häuser\n• Büros und Unternehmen\n• Restaurants und Cafés\n• Hotels\n• Praxen und Kanzleien\n• Fitnessstudios\n• Schulen und Kindergärten\n• Messen und Events"
+    },
+    {
+      "question": "Welche Motive sind möglich?",
+      "answer": "Nahezu alles ist möglich:\n• Firmenlogos\n• Fotos\n• Kunstwerke\n• Schriftzüge und Zitate\n• Kinderzimmer-Motive\n• Landschaften\n• Individuelle Designs"
+    },
+    {
+      "question": "Wie läuft eine Bestellung ab?",
+      "answer": "1. Sie senden uns Ihre Idee oder Ihr Motiv.\n2. Wir prüfen die Umsetzbarkeit und erstellen ein Angebot.\n3. Gemeinsam legen wir Größe und Position fest.\n4. Der Wanddruck wird direkt bei Ihnen vor Ort umgesetzt."
+    },
+    {
+      "question": "Was kostet ein Wanddruck?",
+      "answer": "Die Kosten richten sich nach Größe, Motiv, Untergrund und Aufwand. Gerne erstellen wir Ihnen ein individuelles und unverbindliches Angebot.",
+      "link": {
+        "href": "#calculator",
+        "text": "Zum Preiskalkulator"
+      }
+    },
+    {
+      "question": "Ist der Druck umweltfreundlich?",
+      "answer": "Wir verwenden moderne Drucktechnologien mit emissionsarmen Farben aus europäischer Herstellung. Dadurch ist der Druckprozess sauber und für Innenräume geeignet. Im Vergleich zu klassischem Graffiti oder einer Wandbemalung wird deutlich weniger Farbe benötigt – etwa ein Esslöffel pro Quadratmeter."
+    },
+    {
+      "question": "In welchem Gebiet bieten Sie Ihre Leistungen an?",
+      "answer": "Wir sind flexibel und führen Projekte sowohl regional als auch überregional durch. Kontaktieren Sie uns einfach mit Ihrem Standort und Ihrem Projektwunsch."
+    },
+    {
+      "question": "Ist der Druck kratzfest?",
+      "answer": "Der Druck ist sofort trocken und im normalen Gebrauch robust gegen Kratzer. Die Belastbarkeit hängt zusätzlich von der Oberfläche und der Nutzung des Raums ab."
+    },
+    {
+      "question": "Wie kann ich ein Angebot anfordern?",
+      "answer": "Senden Sie uns Ihr Wunschmotiv, die ungefähren Maße der Wand sowie einige Fotos der Fläche. Anschließend erhalten Sie ein individuelles Angebot.",
+      "link": {
+        "href": "#contact",
+        "text": "Zum Kontaktformular"
+      }
+    }
+  ],
+  "media": {
+    "logo": "assets/img/main-wallprint-logo.png",
+    "heroVideo": "./assets/video/hero-video.mp4?v=githubfix20260712a",
+    "gallery": [
+      {
+        "src": "assets/img/mainwall-pics/mwp-wall-tropical.webp",
+        "caption": "Wanddrucke",
+        "alt": "Wanddruck mit Pflanzenmotiv"
+      },
+      {
+        "src": "assets/img/mainwall-pics/mwp-acoustic-lath.webp",
+        "caption": "Akustikpaneele",
+        "alt": "Akustikpaneele"
+      },
+      {
+        "src": "assets/img/mainwall-pics/mwp-banner-rollup.webp",
+        "caption": "Stoffbanner",
+        "alt": "Stoffbanner"
+      },
+      {
+        "src": "assets/img/mainwall-pics/mwp-designer-tablet-restored.webp",
+        "caption": "Designerstellung",
+        "alt": "Design auf Tablet"
+      },
+      {
+        "src": "assets/img/mainwall-pics/mwp-leinwand-sunflowers.webp",
+        "caption": "Leinwand",
+        "alt": "Leinwand"
+      },
+      {
+        "src": "assets/img/mainwall-pics/mwp-wall-kindergarten.webp",
+        "caption": "Kreative Räume",
+        "alt": "Kinderzimmer"
+      }
+    ],
+    "moodboard": [
+      {
+        "src": "assets/img/mainwall-pics/mwp-designer-tablet-restored.webp",
+        "alt": "Designidee"
+      },
+      {
+        "src": "assets/img/mainwall-pics/mwp-leinwand-floral.webp",
+        "alt": "Florales Design"
+      },
+      {
+        "src": "assets/img/mainwall-pics/mwp-acoustic-samples.webp",
+        "alt": "Materialmuster"
+      },
+      {
+        "src": "assets/img/mainwall-pics/mwp-banner-display.webp",
+        "alt": "Banner"
+      }
+    ],
+    "heroPoster": "./assets/img/hero-video-poster.webp?v=githubfix20260712a"
+  },
+  "pricing": {
+    "baseRateEUR": 220,
+    "minArea": 2,
+    "newDesignEUR": 150,
+    "fastMultiplier": 1.18,
+    "freeDistanceKm": 50,
+    "extraKmRateEUR": 0.5,
+    "maxHeightM": 4
+  },
+  "contact": {},
+  "social": {},
+  "design": {}
+}

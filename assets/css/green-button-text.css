@@ -1,0 +1,51 @@
+/* Main WallPrint: every accent-colored interactive control uses black text/icons. */
+:root {
+  --mwp-green-button-text: #050505;
+}
+
+.btn.primary,
+.btn.primary:visited,
+.mini-btn,
+.nav-cta,
+.floating-cta a:first-child,
+.home-page .editorial-button--primary,
+.home-page .editorial-button--primary:visited,
+.home-page .desktop-dropdown a:hover,
+.home-page .benefit-accordion-item[open] summary::after,
+.sub-menu a:hover,
+.button--primary,
+.button--primary:visited,
+.mode-badge,
+.mode-switch__button.is-active,
+.mobile-control-tab.is-active,
+.mobile-accordion__item.is-open .mobile-accordion__trigger,
+.desktop-accordion .mobile-accordion__item.is-open .mobile-accordion__trigger,
+.icon-button:hover,
+.text-button:hover:not(.text-button--danger),
+.secondary-upload:hover,
+.direction-pad button:hover,
+.button--secondary:hover,
+.toast,
+.print-safe-area > span {
+  color: var(--mwp-green-button-text) !important;
+}
+
+/* Keep SVG icons aligned with the text color on accent controls. */
+.btn.primary svg,
+.mini-btn svg,
+.nav-cta svg,
+.floating-cta a:first-child svg,
+.home-page .editorial-button--primary svg,
+.button--primary svg,
+.mode-switch__button.is-active svg,
+.mobile-control-tab.is-active svg,
+.mobile-accordion__item.is-open .mobile-accordion__trigger svg,
+.desktop-accordion .mobile-accordion__item.is-open .mobile-accordion__trigger svg,
+.icon-button:hover svg,
+.text-button:hover:not(.text-button--danger) svg,
+.secondary-upload:hover svg,
+.direction-pad button:hover svg,
+.button--secondary:hover svg {
+  color: var(--mwp-green-button-text) !important;
+  stroke: currentColor;
+}

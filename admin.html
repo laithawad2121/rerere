@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="de">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Main WallPrint</title>
+<link href="assets/img/favicon-main-wallprint.png" rel="icon" type="image/png"/>
+<link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="#3894C4" name="theme-color"/>
+<meta content="noindex,nofollow" name="robots"/>
+<link href="assets/css/styles.css?v=designer-title-20260713" rel="stylesheet"/>
+<link href="assets/css/admin.css?v=designer-title-20260713" rel="stylesheet"/>
+
+<link rel="stylesheet" href="assets/css/text-accent-3894c4.css?v=1">
+</head>
+<body class="admin-body admin-studio-body">
+<div class="admin-login" id="adminLogin">
+<div class="admin-login-card">
+<img alt="Main WallPrint Logo" src="assets/img/main-wallprint-logo.png"/>
+<p class="eyebrow">Admin Studio</p>
+<h1>Website bearbeiten.</h1>
+<label>Passwort
+        <input autocomplete="current-password" id="adminPassword" placeholder="Passwort eingeben" type="password"/>
+</label>
+<button class="btn primary" id="adminLoginBtn" type="button">Öffnen</button>
+</div>
+</div>
+<header class="admin-topbar">
+<a class="admin-brand" href="index.html" target="_blank">
+<img alt="Main WallPrint" src="assets/img/main-wallprint-logo.png"/>
+</a>
+<div class="admin-top-actions">
+<button class="btn ghost" id="previewBtn" type="button">Vorschau</button>
+<button class="btn primary" id="saveBtn" type="button">Speichern</button>
+<button class="btn ghost" id="exportBtn" type="button">Veröffentlichungsdatei</button>
+</div>
+</header>
+<main class="admin-studio">
+<aside class="admin-nav">
+<input id="adminSearch" placeholder="Suchen..." type="search"/>
+<button class="active" data-tab="dashboard">Dashboard</button>
+<button data-tab="structure">Aufbau</button>
+<button data-tab="texts">Texte</button>
+<button data-tab="services">Leistungen</button>
+<button data-tab="faq">FAQ</button>
+<button data-tab="media">Bilder &amp; Medien</button>
+<button data-tab="team">Team</button>
+<button data-tab="tools">Tools &amp; Preise</button>
+<button data-tab="design">Design</button>
+<button data-tab="contact">Kontakt &amp; Links</button>
+<button data-tab="private">Interne Notizen</button>
+<button data-tab="backup">Backup</button>
+</aside>
+<section class="admin-content">
+<div class="admin-panel active" data-panel="dashboard">
+<div class="panel-hero">
+<p class="eyebrow">Dashboard</p>
+<h2>Alles an einem Ort.</h2>
+<p>Texte, Reihenfolge, Sichtbarkeit, Bilder, Leistungen, FAQ, Team, Preise, Kontakt und Design bequem bearbeiten.</p>
+</div>
+<div class="quick-grid">
+<button data-jump="structure">Reihenfolge ändern</button>
+<button data-jump="texts">Texte bearbeiten</button>
+<button data-jump="services">Leistungen pflegen</button>
+<button data-jump="media">Bilder tauschen</button>
+<button data-jump="faq">FAQ verwalten</button>
+<button data-jump="design">Design anpassen</button>
+</div>
+</div>
+<div class="admin-panel" data-panel="structure">
+<div class="panel-head"><p class="eyebrow">Drag &amp; Drop</p><h2>Aufbau der Website.</h2><p>Bereiche ziehen, ein- oder ausblenden und mit Pfeilen verschieben.</p></div>
+<div class="section-list" id="sectionList"></div>
+</div>
+<div class="admin-panel" data-panel="texts">
+<div class="panel-head"><p class="eyebrow">Content</p><h2>Alle Haupttexte.</h2><p>Überschriften, Einleitungen, Buttons und SEO-Basistexte.</p></div>
+<div class="editor-list" id="textEditor"></div>
+</div>
+<div class="admin-panel" data-panel="services">
+<div class="panel-head"><p class="eyebrow">Leistungen</p><h2>Dienstleistungen bearbeiten.</h2><p>Titel, Beschreibung, Link und optionales Bild je Leistung.</p></div>
+<div class="cards-editor" id="servicesEditor"></div>
+</div>
+<div class="admin-panel" data-panel="faq">
+<div class="panel-head"><p class="eyebrow">FAQ</p><h2>Fragen &amp; Antworten.</h2><p>Neue Fragen hinzufügen, Reihenfolge ändern oder Antworten bearbeiten.</p></div>
+<div class="panel-actions"><button class="btn primary" id="addFaqBtn" type="button">Frage hinzufügen</button></div>
+<div class="cards-editor" id="faqEditor"></div>
+</div>
+<div class="admin-panel" data-panel="media">
+<div class="panel-head"><p class="eyebrow">Medien</p><h2>Bilder, Logo und Video.</h2><p>Pfad oder URL eintragen. Bestehende Dateien bleiben unverändert.</p></div>
+<div class="editor-list" id="mediaEditor"></div>
+</div>
+<div class="admin-panel" data-panel="team">
+<div class="panel-head"><p class="eyebrow">Team</p><h2>Team-Bereich.</h2><p>Namen, Rollen, Kurzprofile und Bilder ändern.</p></div>
+<div class="cards-editor" id="teamEditor"></div>
+</div>
+<div class="admin-panel" data-panel="tools">
+<div class="panel-head"><p class="eyebrow">Tools</p><h2>Preise &amp; Rechner.</h2><p>Grundwerte für den Preiskalkulator und Tool-Beschriftungen.</p></div>
+<div class="editor-list" id="toolsEditor"></div>
+</div>
+<div class="admin-panel" data-panel="design">
+<div class="panel-head"><p class="eyebrow">Design</p><h2>Look &amp; Feel.</h2><p>Farben, Gewichtung und Abstände einstellen.</p></div>
+<div class="editor-list" id="designEditor"></div>
+</div>
+<div class="admin-panel" data-panel="contact">
+<div class="panel-head"><p class="eyebrow">Kontakt</p><h2>Kontakt &amp; externe Links.</h2><p>E-Mail, Telefon und Social Links verwalten.</p></div>
+<div class="editor-list" id="contactEditor"></div>
+</div>
+<div class="admin-panel" data-panel="private">
+<div class="panel-head"><p class="eyebrow">Privat</p><h2>Interne Notizen.</h2><p>Diese Notizen werden nicht für Besucher veröffentlicht.</p></div>
+<div class="editor-list" id="privateEditor"></div>
+</div>
+<div class="admin-panel" data-panel="backup">
+<div class="panel-head"><p class="eyebrow">Backup</p><h2>Import &amp; Export.</h2><p>Für die Veröffentlichung die Datei site-config.js?v=designer-title-20260713on herunterladen und nach assets/data/site-config.js?v=designer-title-20260713on hochladen.</p></div>
+<div class="backup-grid">
+<button class="btn primary" id="downloadPublicBtn" type="button">site-config.js?v=designer-title-20260713on herunterladen</button>
+<button class="btn ghost" id="downloadFullBtn" type="button">Full Backup herunterladen</button>
+<label class="import-box">Backup importieren <input accept="application/json" id="importConfig" type="file"/></label>
+<button class="btn ghost danger" id="resetBtn" type="button">Zurücksetzen</button>
+</div>
+</div>
+</section>
+<aside class="admin-preview">
+<div class="preview-head">
+<strong>Live Vorschau</strong>
+<button id="refreshPreviewBtn" type="button">↻</button>
+</div>
+<iframe id="previewFrame" src="index.html" title="Website Vorschau"></iframe>
+</aside>
+</main>
+<div class="admin-toast" id="adminToast"></div>
+<script src="assets/js/admin.js?v=designer-title-20260713"></script>
+</body>
+</html>
